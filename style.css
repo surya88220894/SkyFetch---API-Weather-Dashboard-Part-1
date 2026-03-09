@@ -8,13 +8,24 @@ height:100vh;
 margin:0;
 }
 
+/* Main Container */
+
 .container{
 background:white;
 padding:30px;
 border-radius:12px;
 width:600px;
 text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
 }
+
+/* Title */
+
+h1{
+margin-bottom:10px;
+}
+
+/* Search Section */
 
 .search-box{
 margin-bottom:20px;
@@ -25,6 +36,7 @@ padding:10px;
 width:60%;
 border-radius:6px;
 border:1px solid #ccc;
+font-size:14px;
 }
 
 button{
@@ -34,11 +46,32 @@ background:#667eea;
 color:white;
 border-radius:6px;
 cursor:pointer;
+transition:0.3s;
 }
+
+button:hover
+
+/* Weather Info */
 
 .weather-info{
 margin-top:20px;
 }
+
+.weather-info img{
+width:90px;
+}
+
+.weather-info h1{
+font-size:40px;
+margin:10px 0;
+}
+
+.weather-info p{
+text-transform:capitalize;
+color:#555;
+}
+
+/* Forecast Section */
 
 .forecast-section{
 margin-top:30px;
@@ -57,6 +90,7 @@ background:#f5f5f5;
 padding:15px;
 border-radius:10px;
 transition:0.3s;
+text-align:center;
 }
 
 .forecast-card:hover{
@@ -68,17 +102,93 @@ box-shadow:0 4px 10px rgba(0,0,0,0.2);
 width:60px;
 }
 
+.forecast-card p{
+font-size:14px;
+text-transform:capitalize;
+}
+
+/* Loading */
+
 .loading{
 font-size:18px;
+color:#555;
 }
+
+/* Error */
 
 .error{
 color:red;
 font-weight:bold;
+margin-top:15px;
 }
 
+/* Recent Searches */
+
+.recent-searches-section{
+margin:20px 0;
+display:none;
+}
+
+.recent-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+}
+
+#recent-searches-container{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+}
+
+.recent-search-btn{
+padding:6px 14px;
+border-radius:20px;
+border:1px solid #ddd;
+background:#f0f0f0;
+cursor:pointer;
+font-size:0.9rem;
+transition:0.3s;
+}
+
+.recent-search-btn:hover{
+background:#667eea;
+color:white;
+transform:translateY(-2px);
+}
+
+/* Clear History Button */
+
+.clear-history-btn{
+font-size:0.8rem;
+padding:4px 10px;
+border-radius:5px;
+border:1px solid #ddd;
+background:white;
+cursor:pointer;
+}
+
+.clear-history-btn:hover{
+background:#ff4d4d;
+color:white;
+}
+
+/* Responsive */
+
 @media(max-width:768px){
+
+.container{
+width:90%;
+}
+
 .forecast-container{
 grid-template-columns:repeat(2,1fr);
 }
+
+input{
+width:55%;
+}
+
 }

@@ -1,10 +1,21 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>SkyFetch Weather Dashboard</title>
+
 <link rel="stylesheet" href="style.css">
+
+<!-- Axios CDN -->
+
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
 </head>
 
 <body>
@@ -13,16 +24,59 @@
 
 <h1>🌤 SkyFetch Weather Dashboard</h1>
 
+<!-- Search Section -->
+
 <div class="search-box">
-<input type="text" id="city-input" placeholder="Enter city name">
-<button id="search-btn">Search</button>
+
+<input
+type="text"
+id="city-input"
+placeholder="Enter city name..."
+
+>
+
+<button id="search-btn">
+Search
+</button>
+
 </div>
 
-<div id="weather-display"></div>
+<!-- Recent Searches -->
+
+<div id="recent-searches-section" class="recent-searches-section">
+
+<div class="recent-header">
+
+<h4>Recent Searches</h4>
+
+<button 
+id="clear-history-btn"
+class="clear-history-btn">
+
+Clear
+
+</button>
 
 </div>
+
+<div id="recent-searches-container"></div>
+
+</div>
+
+<!-- Weather Display -->
+
+<div id="weather-display">
+
+<p>Search for a city to see weather 🌍</p>
+
+</div>
+
+</div>
+
+<!-- JavaScript -->
 
 <script src="app.js"></script>
 
 </body>
+
 </html>

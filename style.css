@@ -1,0 +1,84 @@
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#667eea,#764ba2);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:12px;
+width:600px;
+text-align:center;
+}
+
+.search-box{
+margin-bottom:20px;
+}
+
+input{
+padding:10px;
+width:60%;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:#667eea;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.weather-info{
+margin-top:20px;
+}
+
+.forecast-section{
+margin-top:30px;
+border-top:2px solid #eee;
+padding-top:20px;
+}
+
+.forecast-container{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:10px;
+}
+
+.forecast-card{
+background:#f5f5f5;
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.forecast-card:hover{
+transform:translateY(-5px);
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.forecast-card img{
+width:60px;
+}
+
+.loading{
+font-size:18px;
+}
+
+.error{
+color:red;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+.forecast-container{
+grid-template-columns:repeat(2,1fr);
+}
+}
